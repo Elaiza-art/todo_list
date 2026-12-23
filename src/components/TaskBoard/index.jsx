@@ -13,14 +13,10 @@ const LEVELS = [
 ];
 
 export const TaskBoard = function () {
-  const { data: tasks } = useTasks();
+  const { data: tasks = [] } = useTasks();
   const [filter, setFilter] = useState("all");
 
-  const doneCount = tasks
-    ? tasks.filter(function (t) {
-        return t.isDone;
-      }).length
-    : 0;
+  const doneCount = tasks ? tasks.filter((task) => task.isDone).length : 0;
   const total = tasks ? tasks.length : 0;
 
   const filtered =

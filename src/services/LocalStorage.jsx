@@ -16,7 +16,7 @@ export const LocalStorageService = {
       parsedTasks[i].__proto__ = Task.prototype;
     }
 
-    return parsedTasks;
+    return parsedTasks; 
   },
 
   saveTasks: function (tasks) {

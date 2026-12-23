@@ -3,11 +3,7 @@ import { LocalStorageService } from "../../services/LocalStorage";
 import { Task } from "../entity/Task";
 
 const runPromise = function (func) {
-  return new Promise(function (resolve) {
-    setTimeout(function () {
-      resolve(func());
-    }, 500);
-  });
+  return Promise.resolve(func());
 };
 
 export const useTasks = function () {
