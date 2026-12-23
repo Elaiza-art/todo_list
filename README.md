@@ -1,3 +1,5 @@
+Ссылка на дизайн карточки - https://www.figma.com/design/H3Tk25xXrBScWKYJJ6HL7R/Untitled?node-id=4-3&t=PHZRYDJfdtJ4nXgX-0
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
