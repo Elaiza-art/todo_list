@@ -135,22 +135,11 @@ export const ListItem = function ({ task }) {
     toggleTask(task.id);
   };
 
-  const onDotKeyDown = function (e) {
-    if (e.key === "Enter" || e.key === " ") {
-      e.preventDefault();
-      onDotClick(e);
-    }
-  };
-
   return (
     <Task $isDone={task.isDone} onClick={onTaskClick}>
       <Dot
-        role="button"
-        tabIndex={0}
         $level={task.difficulty}
         onClick={onDotClick}
-        onKeyDown={onDotKeyDown}
-        aria-label={`Сложность: ${task.difficulty}. Кликни, чтобы изменить`}
         title={`Сложность: ${task.difficulty}. Кликни, чтобы изменить`}
       />
       <Title $isDone={task.isDone}>{task.title}</Title>
